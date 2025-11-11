@@ -8,7 +8,7 @@ def handle_from_context(context: str):
             "message": "контекст пуст, сэр.",
         }
 
-    snippet = context[-200:]
+    snippet = context[-300:]
     return {
         "intent": "search_from_context",
         "message": f"в последнем разговоре было: {snippet}",

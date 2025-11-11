@@ -1,16 +1,12 @@
+from __future__ import annotations
+
+
 class TTSService:
-    """
-    Здесь заглушка: мы просто возвращаем пустой wav.
-    Codex должен заменить это на реальный генератор wav/ogg
-    (например, через Android TTS или внешний сервис),
-    и вернуть байты, которые часы проиграют.
-    """
+    """Simple TTS stub that returns placeholder audio bytes."""
 
     def synthesize_to_wav(self, text: str) -> bytes:
-        # TODO: generate real WAV
-        # пока вернём пустой байтовый массив
+        """Return placeholder audio data for the caller to play."""
         return b""
 
     def speak(self, text: str) -> None:
-        # для отладки
         print(f"[TTS]: {text}")

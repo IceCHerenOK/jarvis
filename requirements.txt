@@ -3,3 +3,6 @@ uvicorn
 python-dotenv
 requests
 pydantic
+numpy
+soundfile
+faster-whisper

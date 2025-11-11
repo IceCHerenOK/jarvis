@@ -24,9 +24,11 @@ class JarvisCore:
 
         reply_text = "Да, сэр."
         reply_audio = self.tts.synthesize_to_wav(reply_text)
+codex/create-project-structure-for-jarvis-yy28j6
         reply_audio_b64 = (
             base64.b64encode(reply_audio).decode("utf-8") if reply_audio else ""
         )
+main
         return self.last_context_text, reply_text, reply_audio_b64
 
     def handle_text_command(self, text: str, context: str | None = None) -> Dict[str, Any]:
